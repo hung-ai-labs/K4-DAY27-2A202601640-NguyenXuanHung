@@ -1,0 +1,4 @@
+
+langgraph>=0.2
+streamlit>=1.36
+pydantic>=2.0
